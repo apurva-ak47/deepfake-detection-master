@@ -1,0 +1,16 @@
+{
+  "name": "mern-bookstore",
+  "version": "1.0.0",
+  "main": "server/index.js",
+  "scripts": {
+    "build": "cd client && npm install && npm run build",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "mongoose": "^8.23.0",
+    "razorpay": "^2.9.6"
+  }
+}
